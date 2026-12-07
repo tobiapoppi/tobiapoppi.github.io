@@ -130,10 +130,26 @@ h2 {
   -webkit-transition: opacity .2s ease-in-out;
 }
 
+.wikivideoqa-preview,
+.wikivideoqa-preview img {
+  display: block;
+}
+
+.wikivideoqa-preview img {
+  width: 100%;
+}
+
+.wikivideoqa-hover {
+  inset: 0;
+}
+
+.wikivideoqa-hover,
 .shieldclip-after {
   opacity: 0;
 }
 
+.wikivideoqa-publication:hover .wikivideoqa-hover,
+.wikivideoqa-publication:focus-within .wikivideoqa-hover,
 .shieldclip-publication:hover .shieldclip-after,
 .shieldclip-publication:focus-within .shieldclip-after {
   opacity: 1;
@@ -213,6 +229,11 @@ span.highlight {
   vertical-align: top;
 }
 
+.affiliation-logos td {
+  padding: 14px;
+  text-align: center;
+}
+
 .affiliation-logos img {
   height: auto;
   max-width: 100%;
@@ -288,12 +309,24 @@ span.highlight {
     padding-bottom: 0;
   }
 
+  .affiliation-logos tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+
   .affiliation-logos td {
+    box-sizing: border-box;
+    width: 100%;
     padding: 10px;
   }
 
   .affiliation-logos img {
     width: 90px;
+  }
+
+  .affiliation-logos .university-logo {
+    width: 160px;
   }
 
   .publications-table tbody,
