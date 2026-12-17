@@ -47,7 +47,7 @@
                   My research advances <code>Generative AI</code> and <code>Multimodal Architectures</code> while aligning state-of-the-art systems with human values.
                 </p>
                 <p>
-                  I build safety-alignment, model-steering, evaluation, and synthetic-data workflows for reliable AI systems. My work includes publications at <strong>CVPR (Highlight)</strong>, <strong>ECCV</strong>, <strong>EMNLP</strong>, and <strong>ICPR (Oral)</strong>. Selected work is <span class="highlight">highlighted</span>.
+                  I build safety-alignment, model-steering, evaluation, and synthetic-data workflows for reliable AI systems. Our <a href="#cross-model-safety">paper on cross-model steering for safe visual generation</a> was accepted at <strong>ICLR 2027</strong>. I have also published at <strong>CVPR (Highlight)</strong>, <strong>ECCV</strong>, <strong>EMNLP</strong>, and <strong>ICPR (Oral)</strong>. Selected work is <span class="highlight">highlighted</span>.
                 </p>
               </td>
             </tr>
@@ -117,37 +117,7 @@
             </tr>
           </tbody></table>
           <table class="publications-table" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr class="wikivideoqa-publication">
-      <td style="padding:16px;width:20%;vertical-align:middle">
-        <!-- WikiVideoQA explorer clips: Asian small-clawed otter playing with rock; Atlantic puffins (Fratercula arctica) in Iceland. -->
-        <a class="one wikivideoqa-preview" href="https://aimagelab.github.io/WikiVideoQA/explorer.html" aria-label="Explore WikiVideoQA video examples">
-          <img src="images/publication_preview/wikivideoqa-otter.gif" alt="An Asian small-clawed otter playing with a pebble">
-          <span class="two wikivideoqa-hover">
-            <img src="images/publication_preview/wikivideoqa-puffin.gif" alt="An Atlantic puffin in Iceland">
-          </span>
-        </a>
-      </td>
-      <td style="padding:8px;width:80%;vertical-align:middle">
-        <a href="https://aimagelab.github.io/WikiVideoQA/"><span class="papertitle">WikiVideoQA: Linking Videos to Encyclopedic Knowledge</span></a>
-        <br>
-        Marco Morini, <strong>Tobia Poppi</strong>, Sara Sarto,
-        <a href="https://florianschiffers.com/">Florian Schiffers</a>,
-        <a href="https://aimagelab.ing.unimore.it/imagelab/person.asp?idpersona=1">Rita Cucchiara</a>,
-        <a href="https://aimagelab.ing.unimore.it/imagelab/person.asp?idpersona=90">Marcella Cornia</a>,
-        <a href="https://www.lorenzobaraldi.com/">Lorenzo Baraldi</a>
-        <br>
-        <em>arXiv</em>, 2026
-        <br>
-        <a href="https://aimagelab.github.io/WikiVideoQA/">project page</a> /
-        <a href="https://arxiv.org/abs/2612.04507">arXiv</a> /
-        <a href="https://github.com/aimagelab/WikiVideoQA">code</a> /
-        <a href="https://huggingface.co/datasets/aimagelab/WikiVideoQA">dataset</a> /
-        <a href="https://aimagelab.github.io/WikiVideoQA/explorer.html">explore examples</a>
-        <p>WikiVideoQA pairs 13,104 videos with over 108,000 questions whose answers require knowledge beyond what is visible on screen. Models must identify the relevant entity in the footage and retrieve a supporting passage from Wikipedia.</p>
-      </td>
-    </tr>
-
-    <tr onmouseout="cms_stop()" onmouseover="cms_start()">
+    <tr id="cross-model-safety" onmouseout="cms_stop()" onmouseover="cms_start()">
       <td style="padding:16px;width:20%;vertical-align:middle">
         <div class="one">
           <div class="two" id='cms_image'>
@@ -181,7 +151,7 @@
 				<a href="https://www.lorenzobaraldi.com/">Lorenzo Baraldi</a>,
 				<a href="https://aimagelab.ing.unimore.it/imagelab/person.asp?idpersona=1">Rita Cucchiara</a>
 				<br>
-        <em>arXiv</em>, 2026
+        <em>ICLR</em>, 2027
         <br>
         <a href="https://aimagelab.github.io/cross-model-safety-representations/">project page</a>
         /
@@ -192,6 +162,36 @@
         <p>
         We study whether safety directions learned in one language model can transfer across representation spaces to steer heterogeneous visual generators, reducing unsafe generations through benign-only alignment while preserving generation utility.
         </p>
+      </td>
+    </tr>
+
+    <tr class="wikivideoqa-publication">
+      <td style="padding:16px;width:20%;vertical-align:middle">
+        <!-- WikiVideoQA explorer clips: Asian small-clawed otter playing with rock; Atlantic puffins (Fratercula arctica) in Iceland. -->
+        <a class="one wikivideoqa-preview" href="https://aimagelab.github.io/WikiVideoQA/explorer.html" aria-label="Explore WikiVideoQA video examples">
+          <img src="images/publication_preview/wikivideoqa-otter.gif" alt="An Asian small-clawed otter playing with a pebble">
+          <span class="two wikivideoqa-hover">
+            <img src="images/publication_preview/wikivideoqa-puffin.gif" alt="An Atlantic puffin in Iceland">
+          </span>
+        </a>
+      </td>
+      <td style="padding:8px;width:80%;vertical-align:middle">
+        <a href="https://aimagelab.github.io/WikiVideoQA/"><span class="papertitle">WikiVideoQA: Linking Videos to Encyclopedic Knowledge</span></a>
+        <br>
+        Marco Morini, <strong>Tobia Poppi</strong>, Sara Sarto,
+        <a href="https://florianschiffers.com/">Florian Schiffers</a>,
+        <a href="https://aimagelab.ing.unimore.it/imagelab/person.asp?idpersona=1">Rita Cucchiara</a>,
+        <a href="https://aimagelab.ing.unimore.it/imagelab/person.asp?idpersona=90">Marcella Cornia</a>,
+        <a href="https://www.lorenzobaraldi.com/">Lorenzo Baraldi</a>
+        <br>
+        <em>arXiv</em>, 2026
+        <br>
+        <a href="https://aimagelab.github.io/WikiVideoQA/">project page</a> /
+        <a href="https://arxiv.org/abs/2612.04507">arXiv</a> /
+        <a href="https://github.com/aimagelab/WikiVideoQA">code</a> /
+        <a href="https://huggingface.co/datasets/aimagelab/WikiVideoQA">dataset</a> /
+        <a href="https://aimagelab.github.io/WikiVideoQA/explorer.html">explore examples</a>
+        <p>WikiVideoQA pairs 13,104 videos with over 108,000 questions whose answers require knowledge beyond what is visible on screen. Models must identify the relevant entity in the footage and retrieve a supporting passage from Wikipedia.</p>
       </td>
     </tr>
 
